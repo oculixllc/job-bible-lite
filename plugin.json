@@ -1,0 +1,19 @@
+{
+  "name": "job-bible-lite",
+  "displayName": "Oculix Job Bible Lite",
+  "version": "1.0.0",
+  "description": "Cloud Architect job description decoder and role playbook generator. Maps JD requirements directly to Google Cloud services and architectural frameworks.",
+  "author": {
+    "name": "Oculix",
+    "url": "https://oculix.io"
+  },
+  "homepage": "https://oculix.io/skills/job-bible/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/oculixllc/job-bible-lite"
+  },
+  "suggestedPrompts": [
+    "Decode this Cloud Architect job description with /job-bible-lite",
+    "Map these enterprise role requirements to GCP architectures using /job-bible-lite"
+  ]
+}

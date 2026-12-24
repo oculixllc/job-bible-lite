@@ -1,0 +1,13 @@
+{
+  "name": "job-bible-lite",
+  "version": "1.0.0",
+  "description": "Cloud Architect job description decoder and role playbook generator. Maps JD requirements to Google Cloud services.",
+  "author": {
+    "name": "Oculix LLC",
+    "url": "https://oculix.io"
+  },
+  "homepage": "https://oculix.io/skills/job-bible/",
+  "repository": "https://github.com/oculixllc/job-bible-lite",
+  "license": "Oculix Free",
+  "keywords": ["career", "cloud-architect", "job-description", "gcp-architecture", "interview-prep"]
+}
