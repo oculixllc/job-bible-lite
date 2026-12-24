@@ -1,6 +1,6 @@
 {
   "name": "job-bible-lite",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Cloud Architect job description decoder and role playbook generator. Maps JD requirements to Google Cloud services.",
   "author": {
     "name": "Oculix LLC",
