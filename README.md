@@ -1,28 +1,10 @@
 # Job Bible (Lite Edition)
 
-> Cloud Architect job description decoder and role onboarding playbook for AI coding agents (Claude Code, Gemini CLI, Cursor, Antigravity).
+> Cloud Architect job description decoder and role onboarding playbook for AI coding agents.
 
-[![Skills CLI](https://img.shields.io/badge/skills-installable-blue)](https://skills.sh)
 [![License](https://img.shields.io/badge/license-Oculix%20Free-green)](LICENSE.md)
 
 **Job Bible Lite** takes any Cloud or Enterprise Architect job description and systematically decodes it into a clear role summary, a JD-to-GCP framework mapping, and an unvarnished gap analysis of what the JD omits.
-
----
-
-## Quickstart
-
-Install directly into your AI coding agent via the Agent Skills CLI:
-
-```bash
-# Install globally for all agents (Claude Code, Gemini CLI, Cursor, Codex)
-npx skills add oculixllc/job-bible-lite -g -a '*'
-
-# Or install globally for Claude Code specifically:
-npx skills add oculixllc/job-bible-lite -g -a claude-code
-
-# Or install to current project only:
-npx skills add oculixllc/job-bible-lite
-```
 
 ---
 
@@ -33,6 +15,12 @@ Invoke with your agent:
 ```text
 /job-bible-lite [paste Job Description]
 ```
+
+### Safety & Permissions Contract
+
+- **100% Read-Only:** Decodes job description text provided in the conversation.
+- **Local & Private:** Zero external data transmission or credential access.
+- **Grounded Frameworks:** Maps responsibilities directly to verified Google Cloud Well-Architected and SAIF pillars.
 
 ---
 
@@ -48,9 +36,8 @@ Invoke with your agent:
 | **Production Terraform & CLI Snippets** | ❌ | ✅ | ✅ |
 | **Incident & Architecture Runbooks** | ❌ | ✅ | ✅ |
 | **Hard Technical Interview Defense Guide** | ❌ | ✅ | ✅ |
-| **Principal Architect 1-on-1 Strategy Session** | ❌ | ❌ | ✅ |
 
-👉 **Upgrade to Pro or book an executive role intensive at [oculix.io/skills/job-bible](https://oculix.io/skills/job-bible/)**
+Upgrade to Pro at [oculix.io/skills/job-bible](https://oculix.io/skills/job-bible/).
 
 ---
 
