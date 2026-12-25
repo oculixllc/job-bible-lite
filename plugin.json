@@ -16,5 +16,6 @@
     "Decode this Cloud Architect job description with /job-bible-lite",
     "Map these enterprise role requirements to GCP architectures using /job-bible-lite",
     "Build a 30-60-90 day onboarding roadmap and Mermaid diagram for this role"
-  ]
+  ],
+  "logo": "assets/icon.png"
 }

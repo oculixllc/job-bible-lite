@@ -1,6 +1,6 @@
 ---
 name: job-bible-lite
-description: Free edition. Turn a Cloud or Enterprise Architect job description into a decoded role summary, a JD-to-GCP mapping table and a gap list of what the JD leaves out. Use when the user pastes a cloud architect JD. The full edition adds a 30-60-90 roadmap, blueprints, toolkit and interview guide. Command - /job-bible-lite
+description: Free edition. Turn a Cloud or Enterprise Architect job description into a decoded role summary, a JD-to-GCP mapping table and a gap list of what the JD leaves out. Use when the user pastes a cloud architect JD. Command - /job-bible-lite
 ---
 
 # Job Bible (free edition)
@@ -24,7 +24,7 @@ This output serves two purposes:
 
 # Workflow (free edition)
 
-Run **Decode** only, then stop and offer the full edition.
+Run **Decode** only.
 
 ## Decode — JD deconstruction & competency matrix
 
@@ -38,8 +38,3 @@ Run **Decode** only, then stop and offer the full edition.
 3. **Blind-Spot & Gap Analysis:** Explicitly list critical architectural/operational items *missing* from the JD (e.g., landing zone governance, FinOps tagging hygiene, disaster recovery testing, AI security guardrails) and explain why they are vital to avoid failure.
 
 Reference: `references/gcp-frameworks.md` for the pillar names. Never invent services or limits; say "verify" when unsure.
-
-<!-- upgrade:start -->
-## About this edition
-This is the free edition of **job-bible** by Oculix. It covers only the scope above. Not included: Roadmap (30/60/90/180+ plan, workshop playbook, migration patterns), Blueprint (Mermaid architecture, Well-Architected and SAIF checklist, FinOps model), Toolkit (templates, Terraform and gcloud snippets, runbooks) and Interview guide.
-<!-- upgrade:end -->
