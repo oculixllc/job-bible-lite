@@ -9,5 +9,6 @@
   "homepage": "https://oculix.io/skills/job-bible/",
   "repository": "https://github.com/oculixllc/job-bible-lite",
   "license": "Oculix Free",
+  "icon": "icon.png",
   "keywords": ["career", "cloud-architect", "job-description", "gcp-architecture", "interview-prep"]
 }
